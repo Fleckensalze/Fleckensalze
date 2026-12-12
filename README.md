@@ -1,50 +1,38 @@
 <div align="center">
 
-<img src="./assets/whale-banner.svg" alt="Fleckensalze — Animated Whale & ATLAS Telemetry Terminal" width="100%" />
+<img src="./assets/whale-banner.svg" alt="PhilipusDitus — Software Engineer & Roblox Systems Developer" width="100%" />
 
 <br /><br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=600&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=820&height=42&lines=%3E+C%23+%2F+.NET+%2B+SQL+Server+%2B+PrimeVue+Engineering;%3E+7%2B+Years+Building+Performance-Driven+Luau+Systems;%3E+Founder+%40+ATLAS+%7C+Ex-Fury+Tank+System+%40+Tridon;%3E+Fail-Closed+Licensing%2C+AI+Ballistics+%26+Luau+Obfuscation" alt="Terminal Typing Subtitle" />
+**PhilipusDitus** — Software Engineer working with `C# / .NET`, `SQL Server`, and `Vue / PrimeVue`, and Roblox Developer with `7+ years` building server-authoritative `Luau` systems. Founder at **ATLAS**, previously built the **Fury Tank System** at **Tridon**.
 
 <br />
 
-<img src="https://img.shields.io/badge/Building-ATLAS-4D6BFE?style=for-the-badge&logo=robloxstudio&logoColor=white" alt="Building ATLAS" />
-<img src="https://img.shields.io/badge/Luau-7%2B%20Years-00A2FF?style=for-the-badge&logo=luau&logoColor=white" alt="7+ Years Luau" />
-<img src="https://img.shields.io/badge/Stack-C%23%20%2F%20.NET%20%26%20Web-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# / .NET" />
-<a href="https://github.com/Fleckensalze">
-  <img src="https://komarev.com/ghpvc/?username=Fleckensalze&color=58a6ff&style=for-the-badge" alt="Profile Views" />
-</a>
-
-<br /><br />
-
-| Role / Context | Focus & Details |
-| :--- | :--- |
-| **Software Engineer** | Backend systems in `C# / .NET` + `SQL Server` \| Frontend with `PrimeVue`, `Vue`, `JavaScript`, `Vite` — *professional & private client work* |
-| **Roblox Developer** | `7+ years` active experience \| Specializing in performance-driven `Luau` scripting, Studio plugins, VFX, UI & assets |
-| **Background** | `Fury Tank System` @ **Tridon** |
-| **Currently Building** | **ATLAS** — a Roblox development studio |
+<img src="https://img.shields.io/badge/Founder-ATLAS-3a5e88?style=flat-square&labelColor=0d1620" alt="Founder at ATLAS" />
+<img src="https://img.shields.io/badge/Luau-7%2B%20Years-4b6a7c?style=flat-square&labelColor=0d1620" alt="Luau 7+ Years" />
+<img src="https://img.shields.io/badge/Stack-C%23%20%2F%20.NET%20%26%20SQL%20Server-5c2d91?style=flat-square&labelColor=0d1620" alt="C# / .NET & SQL Server" />
+<img src="https://img.shields.io/badge/Edge-Cloudflare%20Workers%20%26%20TS-b8863b?style=flat-square&labelColor=0d1620" alt="Cloudflare Workers & TypeScript" />
 
 </div>
 
 ---
 
-## `//` Engineering Domains
+## Focus Areas
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-### Enterprise & Edge Tooling
-* **Professional Engineering:** Designing and optimizing backend systems in **C# / .NET** with **SQL Server**, paired with responsive web frontends built in **PrimeVue**, **Vue**, **JavaScript**, and **Vite** for professional and private client projects.
-* **Personal Tooling:** Shipping edge APIs, web apps, and native mobile tools with **TypeScript**, **React**, **Vite**, **Cloudflare Workers**, and **Kotlin / Jetpack Compose**.
+### Enterprise & Edge Engineering
+* **Production Backends & Web Apps:** Designing and optimizing backend services in **C# / .NET** with **SQL Server**, paired with frontends in **Vue**, **PrimeVue**, **JavaScript**, and **Vite** for professional and private client work.
+* **Edge & Mobile Tooling:** Shipping edge APIs, operator consoles, and mobile tools with **TypeScript**, **React**, **Cloudflare Workers / D1 / KV**, and **Kotlin / Jetpack Compose**.
 
     </td>
     <td width="50%" valign="top">
 
-### Roblox Studio & Security Pipeline
-* **Performance-Driven Luau:** Over **7 years** of active Roblox Studio engineering focused on scalable, server-authoritative **Luau** architecture.
-* **Full Studio Craft:** Custom Studio plugins, visual effects (**VFX**), responsive UI, and built assets.
-* **IP Protection:** Running an in-house **Lua/Luau obfuscation pipeline** to protect shipped systems end-to-end.
+### Roblox Systems & Security Tooling
+* **Server-Authoritative Luau:** **7+ years** of Roblox Studio engineering focused on scalable, performance-driven **Luau** architecture, custom Studio plugins, **VFX**, responsive UI, and built assets.
+* **Commercial Protection Pipeline:** Building and running an in-house **Lua/Luau obfuscation** and **fail-closed licensing** stack for commercial Roblox products.
 
     </td>
   </tr>
@@ -52,119 +40,70 @@
 
 ---
 
-## `//` ATLAS Ecosystem & Selected Projects
+## ATLAS Ecosystem
 
 ```mermaid
 flowchart LR
-    OBS["Obsidian<br/>Lua/Luau Obfuscator<br/>(--!strict · VM Hiding · Entangled Strings)"]
-    SEN["Sentinel<br/>MBT / IFV Tank Chassis<br/>(Behavior Trees · Ballistics · Networking)"]
-    JAN["ATLAS Janus<br/>Fail-Closed Gate<br/>(HMAC-SHA256 Validation)"]
-    CF[("Cloudflare Workers + D1<br/>License API & Telemetry")]
-    DASH["Management Dashboard<br/>React · TS · Vite<br/>(CSV Export · Live Stats)"]
-    BOT["Discord Bot<br/>License Control"]
+    OBS["Obsidian<br/>Lua/Luau AST Obfuscator<br/>(6 RBX Tiers · EncryptDispatch)"]
+    SEN["Sentinel<br/>MBT / IFV Tank Chassis<br/>(Behavior Trees · Ballistics)"]
+    JAN["ATLAS Janus<br/>Luau Gate Engine<br/>(Whitelist:Gate · GuardRemote)"]
+    CF[("Cloudflare Worker + D1 + KV<br/>License API & Rate Limiter")]
+    CON["Operator Console<br/>React 18 · TypeScript · Vite"]
+    BOT["Discord Control Plane<br/>Ed25519 Slash Commands"]
 
-    OBS -->|"Obfuscates"| JAN
-    SEN -->|"Secured End-to-End"| JAN
-    JAN <-->|"Signed Checks"| CF
-    DASH <-->|"REST API"| CF
-    BOT <-->|"Management"| CF
+    OBS -->|"Protects"| JAN
+    SEN -->|"Gated End-to-End"| JAN
+    JAN <-->|"HMAC-SHA256 v2"| CF
+    CON <-->|"Bearer REST API"| CF
+    BOT <-->|"Ed25519 & Webhooks"| CF
 
-    classDef core fill:#0D1117,stroke:#58A6FF,stroke-width:1.5px,color:#E6EDF3;
-    classDef edge fill:#0C172B,stroke:#79F2FF,stroke-width:2px,color:#FFFFFF;
-    class OBS,SEN,JAN,DASH,BOT core;
+    classDef core fill:#0d1620,stroke:#5f87a8,stroke-width:1.5px,color:#e4edf2;
+    classDef edge fill:#142230,stroke:#cbb17a,stroke-width:2px,color:#f2f6f9;
+    class OBS,SEN,JAN,CON,BOT core;
     class CF edge;
 ```
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+### ATLAS Janus — Fail-Closed Roblox Licensing System
+`Luau` · `TypeScript` · `Cloudflare Workers` · `D1 (SQLite)` · `KV` · `React 18` · `HMAC-SHA256`
 
-### ATLAS Janus — Whitelisting System
-`Luau` · `Cloudflare Workers` · `D1` · `HMAC-SHA256` · `Discord Bot`
+Server-authoritative license gating for commercial Roblox products (`Bootstrap`, `LicenseState`, `Whitelist:Gate`, `Whitelist:GuardRemote`, `Whitelist:Check`). Strictly **fail-closed** by design: missing, expired, or revoked licenses, timeouts, unreachable backends, or tampered modules terminate execution with no soft-fail or demo fallback.
 
-A server-authoritative Roblox license-validation system. HMAC-SHA256-signed license checks run against a **Cloudflare Workers + D1** backend with a Discord management bot. Fail-closed by design (no valid license, no execution) and shipped **obfuscated via our in-house obfuscator**.
+* **Backend & Protocol:** A **Cloudflare Worker + D1 + KV** API verifying **HMAC-SHA256** signed game-server requests (including signature v2 coverage of per-product version maps) with fail-closed D1 per-IP and per-creator rate limiting.
+* **Control Surfaces:** An **Ed25519-verified Discord slash-command** control plane for day-to-day operations alongside a **React 18 + TypeScript + Vite** operator console for bulk license, product, and startup management with CSV export and live stats.
+* **Verification & Licensing:** Tested with 39 SQL assertions against real SQLite; shipped obfuscated via **Obsidian** under the source-available **ATLAS Janus License**.
 
-    </td>
-    <td width="50%" valign="top">
+---
 
-### Management Dashboard
-`React` · `TypeScript` · `Vite` · `Cloudflare API`
+### Obsidian — Roblox-Focused Lua/Luau Obfuscator
+`Lua 5.1 / Luau` · `AST Pipeline` · `Custom VM` · `wasmoon` · `MCP`
 
-Companion administrative web application backed by the Cloudflare-hosted license API — handling license, product, and startup management with **CSV export** and **live stats**.
+Built on [Prometheus](https://github.com/prometheus-lua/Prometheus) by *levno-710 / Elias Oelschner* (MIT) and extended into a Roblox Luau protector via a pure-Lua AST pipeline (`tokenize → Lua 5.1/Luau parse → transform → anti-shadowing rename → unparse`).
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+* **10 Presets (6 RBX Tiers):** Spans from `FeatherRBX` (~1.2× runtime, no VM, entangled strings + flattening) and size-first `CompactRBX` (~1.3×) through `LiteRBX`, `WeakRBX`, `MediumRBX`, and `StrongRBX`.
+* **Protection Passes:** Custom bytecode virtualization (`Vmify` with `mixed` / `tree` / `linear` dispatch and decoy `JunkBlocks`), compile-time affine-bijection `EncryptDispatch` (`f(N) = N·K + C`, zero runtime cost), hash-chained and opt-in per-use-site (`onsite`) string decryption, capability-gated Roblox-safe `AntiTamper`, watermark tripwires, and size-guarded `CompressOutput`.
+* **Tooling & QA:** Shared core powering a binary-safe **CLI**, an in-browser **React + Vite + wasmoon** UI, and an **MCP server** — verified by a Lune real-Luau regression pass and an automated attacker-probe resistance suite.
+
+---
 
 ### Sentinel — Military Tank Chassis
 `Luau` · `Behavior Trees` · `Ballistics` · `ATLAS Janus`
 
-A data-driven MBT/IFV vehicle chassis system supporting multiple variants from a single codebase, featuring a full **AI behavior-tree library**, **ballistics simulation**, and server-authoritative networking — secured end-to-end by the ATLAS Janus gate.
-
-    </td>
-    <td width="50%" valign="top">
-
-### Obsidian — Lua/Luau Obfuscator
-`Lua / Luau` · `--!strict` · `VM Dispatch` · `Prometheus Fork`
-
-A fork of [prometheus-lua/Prometheus](https://github.com/prometheus-lua/Prometheus) by *levno-710 / Elias Oelschner* (Prometheus License). Additions include a **Luau `--!strict` type preprocessor**, **VM-dispatch hiding**, **entangled string encryption**, and **Roblox-safe binary output** — powering the obfuscation pipeline for the whitelisting client.
-
-    </td>
-  </tr>
-</table>
+A data-driven MBT/IFV vehicle chassis supporting multiple vehicle variants from a single codebase, featuring a custom **AI behavior-tree library**, **ballistics simulation**, and server-authoritative networking — gated end-to-end by **ATLAS Janus**.
 
 ---
 
-## `//` Tech Stack
+## Tech Stack
 
-<div align="center">
-
-#### Languages & Environments
-<p>
-  <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/luau-%2300A2FF.svg?style=for-the-badge&logo=luau&logoColor=white" alt="Luau" />
-  <img src="https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS" />
-</p>
-
-#### Frontend, Mobile & Web Technologies
-<p>
-  <img src="https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D" alt="Vue" />
-  <img src="https://img.shields.io/badge/primevue-%2310B981.svg?style=for-the-badge&logo=primevue&logoColor=white" alt="PrimeVue" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/jetpack%20compose-%234285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white" alt="NPM" />
-</p>
-
-#### Databases, Infrastructure & Dev Tools
-<p>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" />
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Roblox%20Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white" alt="Roblox Studio" />
-  <img src="https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
-  <img src="https://img.shields.io/badge/-Swagger-%2385EA2D?style=for-the-badge&logo=swagger&logoColor=173647" alt="Swagger" />
-</p>
-
-</div>
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages & Runtimes** | `C#` · `.NET` · `Luau` · `Lua` · `TypeScript` · `JavaScript` · `Kotlin` · `Node.js` |
+| **Frontend & Mobile** | `Vue` · `PrimeVue` · `React` · `Vite` · `Jetpack Compose` · `HTML5` |
+| **Data, Edge & Roblox** | `SQL Server` · `Cloudflare Workers` · `Cloudflare D1` · `Cloudflare KV` · `Roblox Studio` · `GitLab` · `Swagger` |
 
 ---
 
 <div align="center">
 
-```text
-~^~._.~^~._.~^~._.~^~._.~^~._.~^~._.~^~._.~^~._.~^~._.~^~._.~^~
-   ATLAS // Engineered in deep stacks by Fleckensalze
-~^~._.~^~._.~^~._.~^~._.~^~._.~^~._.~^~._.~^~._.~^~._.~^~._.~^~
-```
-
-[![Profile Views](https://komarev.com/ghpvc/?username=Fleckensalze&color=58a6ff&style=flat-square)](https://github.com/Fleckensalze)
+**ATLAS** · [PhilipusDitus](https://github.com/Fleckensalze)
 
 </div>
